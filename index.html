@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="B-Max Sites — Criamos sites, sistemas, jogos e lojas virtuais com tecnologia moderna e design premium. Do conceito ao topo." />
+  <meta name="keywords" content="criação de sites, desenvolvimento web, lojas virtuais, sistemas web, jogos, SEO, landing pages, aplicativos, automação" />
+  <meta name="author" content="B-Max Sites" />
+  <meta property="og:title" content="B-Max Sites — Projetos que chegam ao topo" />
+  <meta property="og:description" content="Sites, sistemas, jogos e lojas virtuais desenvolvidos com tecnologia moderna e design premium." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bmaxsites.top" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>B-Max Sites — Projetos que chegam ao topo</title>
+  <link rel="canonical" href="https://bmaxsites.top" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo" aria-label="B-Max Sites - Página inicial">
+        <svg class="bmax-icon" viewBox="0 0 60 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Mountain / BM integrated icon -->
+          <path d="M30 4 L54 44 H6 Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M18 44 L30 20 L42 44" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.5"/>
+          <!-- B shape left -->
+          <path d="M11 28 L11 40 M11 28 C11 28 17 28 17 31 C17 34 11 34 11 34 M11 34 C11 34 18 34 18 37 C18 40 11 40 11 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <!-- M shape right -->
+          <path d="M22 40 L22 28 L29 36 L36 28 L36 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#inicio" class="nav-link">Início</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="https://wa.me/554998095175" target="_blank" rel="noopener noreferrer" class="nav-cta" aria-label="Solicitar orçamento via WhatsApp">
+        Solicitar orçamento
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="inicio" aria-label="Seção principal">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-mountains" aria-hidden="true">
+      <svg class="mountain-svg" viewBox="0 0 1440 500" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="0,500 0,380 120,220 240,320 360,150 480,280 600,80 720,200 840,60 960,180 1080,30 1200,160 1320,50 1440,140 1440,500" fill="#0a0a0a"/>
+        <polygon points="0,500 0,430 180,300 300,380 420,240 540,340 660,180 780,280 900,130 1020,250 1140,100 1260,220 1380,120 1440,200 1440,500" fill="#080808" opacity="0.7"/>
+        <polygon points="0,500 0,470 200,370 360,430 500,310 640,400 780,280 920,360 1060,230 1200,320 1340,240 1440,300 1440,500" fill="#060606" opacity="0.9"/>
+      </svg>
+    </div>
+
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Tecnologia de ponta · Design Premium
+      </div>
+      <h1 class="hero-title">
+        CONSTRUÍMOS<br/>
+        <span class="hero-title-accent">PROJETOS</span><br/>
+        QUE CHEGAM<br/>
+        AO TOPO
+      </h1>
+      <p class="hero-subtitle">
+        Sites, sistemas, jogos e lojas virtuais desenvolvidos<br class="br-desktop"/>
+        com tecnologia moderna e design premium.
+      </p>
+      <div class="hero-actions">
+        <a href="#servicos" class="btn-primary">Ver serviços</a>
+        <a href="https://wa.me/554998095175" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          Solicitar orçamento
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <div class="scroll-line"></div>
+        <span>Role para baixo</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about" id="sobre" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-label">Sobre nós</div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <h2 id="about-heading" class="section-title">Excelência em cada<br/><span class="text-accent">pixel e linha de código</span></h2>
+          <p class="about-desc">
+            A B-Max Sites nasceu com uma missão clara: levar negócios ao topo através de soluções digitais que combinam tecnologia de ponta com design impecável. Cada projeto é tratado como uma obra única.
+          </p>
+          <ul class="about-features" role="list">
+            <li class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <strong>Design Moderno</strong>
+                <p>Interfaces que impressionam e convertem</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <div>
+                <strong>Alta Performance</strong>
+                <p>Velocidade e eficiência em cada entrega</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              </div>
+              <div>
+                <strong>SEO Avançado</strong>
+                <p>Visibilidade real nos motores de busca</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <strong>Segurança</strong>
+                <p>Proteção robusta para seu negócio</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-stats reveal-right">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" data-target="100" data-prefix="+" data-suffix="">0</div>
+              <div class="stat-label">Projetos entregues</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="98" data-prefix="" data-suffix="%">0</div>
+              <div class="stat-label">Clientes satisfeitos</div>
+            </div>
+            <div class="stat-card stat-card-wide">
+              <div class="stat-number" data-target="24" data-prefix="" data-suffix="/7">0</div>
+              <div class="stat-label">Suporte disponível</div>
+            </div>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="visual-ring ring-1"></div>
+            <div class="visual-ring ring-2"></div>
+            <div class="visual-ring ring-3"></div>
+            <div class="visual-center">
+              <svg class="bmax-icon-large" viewBox="0 0 60 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30 4 L54 44 H6 Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M18 44 L30 20 L42 44" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.5"/>
+                <path d="M11 28 L11 40 M11 28 C11 28 17 28 17 31 C17 34 11 34 11 34 M11 34 C11 34 18 34 18 37 C18 40 11 40 11 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M22 40 L22 28 L29 36 L36 28 L36 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-label">O que fazemos</div>
+      <h2 id="services-heading" class="section-title text-center">Soluções digitais<br/><span class="text-accent">completas</span></h2>
+      <p class="section-desc text-center">Da ideia à execução, entregamos cada projeto com a mais alta qualidade técnica e visual.</p>
+
+      <div class="services-grid">
+        <!-- Service Cards -->
+        <article class="service-card reveal-up">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Criação de Sites</h3>
+          <p>Sites institucionais e corporativos com design exclusivo, responsivos e otimizados para conversão.</p>
+          <div class="service-tag">Web</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.05s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          </div>
+          <h3>Landing Pages</h3>
+          <p>Páginas de alta conversão para campanhas, lançamentos e captação de leads qualificados.</p>
+          <div class="service-tag">Marketing</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.1s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          </div>
+          <h3>Lojas Virtuais</h3>
+          <p>E-commerces completos com gestão de estoque, pagamentos integrados e experiência de compra impecável.</p>
+          <div class="service-tag">E-commerce</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.15s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Sistemas Web</h3>
+          <p>Plataformas e sistemas sob medida para automatizar processos e escalar seu negócio com tecnologia.</p>
+          <div class="service-tag">Sistema</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.2s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8M12 17v4"/><path d="M7 7l3 3-3 3M13 13h4"/></svg>
+          </div>
+          <h3>Criação de Jogos</h3>
+          <p>Jogos 2D/3D para web, mobile e desktop com mecânicas envolventes e performance otimizada.</p>
+          <div class="service-tag">Games</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.25s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h3>Aplicativos</h3>
+          <p>Apps modernos para iOS e Android com interfaces nativas e experiências memoráveis.</p>
+          <div class="service-tag">Mobile</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.3s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+          </div>
+          <h3>SEO</h3>
+          <p>Estratégia completa de otimização para mecanismos de busca, aumentando sua visibilidade orgânica.</p>
+          <div class="service-tag">Marketing</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.35s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <h3>Hospedagem</h3>
+          <p>Infraestrutura rápida, segura e escalável com suporte especializado e uptime garantido.</p>
+          <div class="service-tag">Infra</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.4s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h8M8 14h4"/></svg>
+          </div>
+          <h3>Bots Telegram</h3>
+          <p>Automação inteligente via Telegram para atendimento, notificações e integração com seus sistemas.</p>
+          <div class="service-tag">Automação</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.45s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <h3>Automação</h3>
+          <p>Fluxos automatizados que eliminam tarefas manuais, economizando tempo e reduzindo erros.</p>
+          <div class="service-tag">Tech</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.5s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Painéis Administrativos</h3>
+          <p>Dashboards completos para gestão do seu negócio com dados em tempo real e relatórios avançados.</p>
+          <div class="service-tag">Sistema</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.55s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+          </div>
+          <h3>Integrações API</h3>
+          <p>Conexão de sistemas, plataformas e ferramentas para criar um ecossistema digital unificado.</p>
+          <div class="service-tag">Tech</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.6s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Manutenção</h3>
+          <p>Suporte contínuo, atualizações e monitoramento para que seu site funcione sempre com máxima eficiência.</p>
+          <div class="service-tag">Suporte</div>
+        </article>
+
+        <article class="service-card reveal-up" style="--delay:0.65s">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3>Design UI/UX</h3>
+          <p>Identidade visual completa, prototipagem e design de interfaces centradas na experiência do usuário.</p>
+          <div class="service-tag">Design</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO -->
+  <section class="portfolio" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="container">
+      <div class="section-label">Nosso trabalho</div>
+      <h2 id="portfolio-heading" class="section-title text-center">Cases de<br/><span class="text-accent">sucesso</span></h2>
+      <p class="section-desc text-center">Projetos reais, resultados reais. Conheça algumas das entregas que nos orgulhamos.</p>
+
+      <div class="portfolio-filters" role="tablist" aria-label="Filtrar portfólio">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+        <button class="filter-btn" data-filter="sites" role="tab" aria-selected="false">Sites</button>
+        <button class="filter-btn" data-filter="sistemas" role="tab" aria-selected="false">Sistemas</button>
+        <button class="filter-btn" data-filter="jogos" role="tab" aria-selected="false">Jogos</button>
+        <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-commerce</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card reveal-up" data-category="sites">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-mockup pm-1">
+                <div class="pm-bar"></div><div class="pm-bar short"></div><div class="pm-content"></div>
+              </div>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-tag">Site Corporativo</span>
+                <h3>Advocacia Silva & Associados</h3>
+                <p>Site institucional premium para escritório de advocacia</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal-up" data-category="ecommerce" style="--delay:0.1s">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-mockup pm-2">
+                <div class="pm-grid">
+                  <div class="pm-item"></div><div class="pm-item"></div>
+                  <div class="pm-item"></div><div class="pm-item"></div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-tag">E-commerce</span>
+                <h3>Moda Express Store</h3>
+                <p>Loja virtual completa com +500 SKUs e pagamento integrado</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal-up" data-category="sistemas" style="--delay:0.2s">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-mockup pm-3">
+                <div class="pm-sidebar"></div>
+                <div class="pm-main">
+                  <div class="pm-bar"></div>
+                  <div class="pm-chart"></div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-tag">Sistema Web</span>
+                <h3>ERP Gestão Completa</h3>
+                <p>Sistema de gestão empresarial com dashboard analítico</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal-up" data-category="jogos" style="--delay:0.05s">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-mockup pm-4">
+                <div class="pm-game-grid">
+                  <div class="pm-pixel" style="background:#fff"></div>
+                  <div class="pm-pixel" style="background:#333"></div>
+                  <div class="pm-pixel" style="background:#fff"></div>
+                  <div class="pm-pixel" style="background:#fff"></div>
+                  <div class="pm-pixel" style="background:#fff"></div>
+                  <div class="pm-pixel" style="background:#333"></div>
+                  <div class="pm-pixel" style="background:#333"></div>
+                  <div class="pm-pixel" style="background:#fff"></div>
+                  <div class="pm-pixel" style="background:#fff"></div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-tag">Jogo Web</span>
+                <h3>PixelQuest Adventure</h3>
+                <p>Jogo 2D com mecânicas inovadoras e +10k usuários ativos</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal-up" data-category="sites" style="--delay:0.15s">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-mockup pm-5">
+                <div class="pm-hero-mini"></div>
+                <div class="pm-bar medium"></div>
+                <div class="pm-bar short"></div>
+              </div>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-tag">Landing Page</span>
+                <h3>Clínica Saúde Total</h3>
+                <p>Landing page com 87% de taxa de conversão em campanhas</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card reveal-up" data-category="sistemas" style="--delay:0.25s">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-preview" aria-hidden="true">
+              <div class="preview-mockup pm-6">
+                <div class="pm-table">
+                  <div class="pm-row header"></div>
+                  <div class="pm-row"></div>
+                  <div class="pm-row"></div>
+                  <div class="pm-row"></div>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-info">
+                <span class="portfolio-tag">Automação</span>
+                <h3>Bot de Atendimento 24/7</h3>
+                <p>Sistema automatizado de atendimento via Telegram e WhatsApp</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-label">Fale conosco</div>
+      <h2 id="contact-heading" class="section-title text-center">Pronto para ir<br/><span class="text-accent">ao topo?</span></h2>
+      <p class="section-desc text-center">Escolha o canal de sua preferência e vamos conversar sobre seu projeto.</p>
+
+      <div class="contact-grid">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/554998095175" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-wa reveal-up" aria-label="Falar no WhatsApp: +55 49 9809-5175">
+          <div class="contact-card-glow"></div>
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+            </svg>
+          </div>
+          <div class="contact-content">
+            <h3>WhatsApp</h3>
+            <p>Fale conosco no WhatsApp</p>
+            <strong>+55 49 9809-5175</strong>
+          </div>
+          <div class="contact-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/bmax_sites" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-ig reveal-up" style="--delay:0.1s" aria-label="Seguir no Instagram: @bmax_sites">
+          <div class="contact-card-glow"></div>
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+          </div>
+          <div class="contact-content">
+            <h3>Instagram</h3>
+            <p>Acompanhe nossos projetos</p>
+            <strong>@bmax_sites</strong>
+          </div>
+          <div class="contact-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <!-- Gmail -->
+        <a href="mailto:bmaxsitesoficial@gmail.com" class="contact-card contact-card-gm reveal-up" style="--delay:0.2s" aria-label="Enviar email para bmaxsitesoficial@gmail.com">
+          <div class="contact-card-glow"></div>
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.910 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+            </svg>
+          </div>
+          <div class="contact-content">
+            <h3>E-mail</h3>
+            <p>Envie sua proposta por e-mail</p>
+            <strong>bmaxsitesoficial@gmail.com</strong>
+          </div>
+          <div class="contact-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo" aria-label="B-Max Sites">
+            <svg class="bmax-icon footer-icon" viewBox="0 0 60 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M30 4 L54 44 H6 Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M18 44 L30 20 L42 44" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.5"/>
+              <path d="M11 28 L11 40 M11 28 C11 28 17 28 17 31 C17 34 11 34 11 34 M11 34 C11 34 18 34 18 37 C18 40 11 40 11 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M22 40 L22 28 L29 36 L36 28 L36 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </a>
+          <p class="footer-tagline">Construímos projetos<br/>que chegam ao topo.</p>
+          <div class="footer-social" aria-label="Redes sociais">
+            <a href="https://wa.me/554998095175" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </a>
+            <a href="https://instagram.com/bmax_sites" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+            <a href="mailto:bmaxsitesoficial@gmail.com" aria-label="E-mail">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.910 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Links do rodapé">
+          <div class="footer-col">
+            <h4>Empresa</h4>
+            <ul role="list">
+              <li><a href="#sobre">Sobre nós</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#portfolio">Portfólio</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Serviços</h4>
+            <ul role="list">
+              <li><a href="#servicos">Criação de Sites</a></li>
+              <li><a href="#servicos">Lojas Virtuais</a></li>
+              <li><a href="#servicos">Sistemas Web</a></li>
+              <li><a href="#servicos">Criação de Jogos</a></li>
+              <li><a href="#servicos">SEO</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 B-Max Sites. Todos os direitos reservados.</p>
+        <p class="footer-credit">Desenvolvido com <span aria-label="amor">♥</span> pela B-Max Sites</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ADMIN (hidden, accessible via /admin or #admin) -->
+  <div class="admin-overlay" id="adminOverlay" role="dialog" aria-modal="true" aria-label="Área administrativa" aria-hidden="true">
+    <!-- Login Screen -->
+    <div class="admin-login" id="adminLogin">
+      <div class="admin-login-card">
+        <div class="admin-login-logo">
+          <svg viewBox="0 0 60 50" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="40">
+            <path d="M30 4 L54 44 H6 Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M18 44 L30 20 L42 44" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round" opacity="0.5"/>
+            <path d="M11 28 L11 40 M11 28 C11 28 17 28 17 31 C17 34 11 34 11 34 M11 34 C11 34 18 34 18 37 C18 40 11 40 11 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M22 40 L22 28 L29 36 L36 28 L36 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <h2>Área Administrativa</h2>
+        <p>Acesso restrito — B-Max Sites</p>
+        <div class="admin-form">
+          <div class="admin-field">
+            <label for="adminUser">Usuário</label>
+            <input type="text" id="adminUser" placeholder="Digite o usuário" autocomplete="username" />
+          </div>
+          <div class="admin-field">
+            <label for="adminPass">Senha</label>
+            <input type="password" id="adminPass" placeholder="Digite a senha" autocomplete="current-password" />
+          </div>
+          <div class="admin-error" id="adminError" role="alert" aria-live="polite"></div>
+          <button class="admin-login-btn" id="adminLoginBtn">Entrar</button>
+        </div>
+        <button class="admin-close-btn" id="adminCloseBtn" aria-label="Fechar área administrativa">✕</button>
+      </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="admin-dashboard" id="adminDashboard" hidden>
+      <aside class="admin-sidebar" role="navigation" aria-label="Menu administrativo">
+        <div class="admin-sidebar-logo">
+          <svg viewBox="0 0 60 50" fill="none" xmlns="http://www.w3.org/2000/svg" width="32" height="26">
+            <path d="M30 4 L54 44 H6 Z" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M11 28 L11 40 M11 28 C11 28 17 28 17 31 C17 34 11 34 11 34 M11 34 C11 34 18 34 18 37 C18 40 11 40 11 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M22 40 L22 28 L29 36 L36 28 L36 40" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <span>B-Max Admin</span>
+        </div>
+        <ul class="admin-nav" role="list">
+          <li><button class="admin-nav-item active" data-panel="dashboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Dashboard
+          </button></li>
+          <li><button class="admin-nav-item" data-panel="messages">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Mensagens
+          </button></li>
+          <li><button class="admin-nav-item" data-panel="clients">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Clientes
+          </button></li>
+          <li><button class="admin-nav-item" data-panel="projects">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Projetos
+          </button></li>
+          <li><button class="admin-nav-item" data-panel="stats">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            Estatísticas
+          </button></li>
+        </ul>
+        <button class="admin-logout-btn" id="adminLogoutBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Sair
+        </button>
+      </aside>
+
+      <main class="admin-main" role="main">
+        <div class="admin-topbar">
+          <h1 class="admin-title" id="adminPanelTitle">Dashboard</h1>
+          <div class="admin-user-info">
+            <span class="admin-badge">Admin</span>
+            <span>BMAXSITES</span>
+          </div>
+        </div>
+
+        <!-- Dashboard Panel -->
+        <div class="admin-panel" id="panel-dashboard">
+          <div class="admin-cards-grid">
+            <div class="admin-stat-card">
+              <div class="asc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+              <div class="asc-info">
+                <div class="asc-value" data-count="47">0</div>
+                <div class="asc-label">Projetos Ativos</div>
+              </div>
+            </div>
+            <div class="admin-stat-card">
+              <div class="asc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+              <div class="asc-info">
+                <div class="asc-value" data-count="89">0</div>
+                <div class="asc-label">Clientes Totais</div>
+              </div>
+            </div>
+            <div class="admin-stat-card">
+              <div class="asc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <div class="asc-info">
+                <div class="asc-value" data-count="12">0</div>
+                <div class="asc-label">Mensagens Novas</div>
+              </div>
+            </div>
+            <div class="admin-stat-card">
+              <div class="asc-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="asc-info">
+                <div class="asc-value" data-count="103">0</div>
+                <div class="asc-label">Projetos Entregues</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-chart-section">
+            <div class="admin-chart-card">
+              <h3>Projetos por mês</h3>
+              <div class="admin-chart" id="adminChart" aria-label="Gráfico de projetos por mês">
+                <div class="chart-bars">
+                  <div class="chart-bar-wrap"><div class="chart-bar" style="--h:60%"></div><span>Jan</span></div>
+                  <div class="chart-bar-wrap"><div class="chart-bar" style="--h:80%"></div><span>Fev</span></div>
+                  <div class="chart-bar-wrap"><div class="chart-bar" style="--h:55%"></div><span>Mar</span></div>
+                  <div class="chart-bar-wrap"><div class="chart-bar" style="--h:90%"></div><span>Abr</span></div>
+                  <div class="chart-bar-wrap"><div class="chart-bar" style="--h:70%"></div><span>Mai</span></div>
+                  <div class="chart-bar-wrap"><div class="chart-bar active" style="--h:100%"></div><span>Jun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="admin-chart-card">
+              <h3>Distribuição de serviços</h3>
+              <div class="admin-donut" aria-label="Distribuição de serviços">
+                <svg viewBox="0 0 100 100" width="140" height="140">
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#222" stroke-width="20"/>
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#fff" stroke-width="20" stroke-dasharray="75 125" stroke-dashoffset="25"/>
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#555" stroke-width="20" stroke-dasharray="40 160" stroke-dashoffset="-50"/>
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#888" stroke-width="20" stroke-dasharray="25 175" stroke-dashoffset="-90"/>
+                  <circle cx="50" cy="50" r="40" fill="none" stroke="#bbb" stroke-width="20" stroke-dasharray="20 180" stroke-dashoffset="-115"/>
+                </svg>
+                <div class="donut-legend">
+                  <span><i style="background:#fff"></i>Sites 45%</span>
+                  <span><i style="background:#555"></i>Sistemas 25%</span>
+                  <span><i style="background:#888"></i>Jogos 15%</span>
+                  <span><i style="background:#bbb"></i>Outros 15%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-recent">
+            <h3>Atividade recente</h3>
+            <ul class="activity-list" role="list">
+              <li class="activity-item"><span class="activity-dot"></span><div><strong>Novo projeto:</strong> Landing Page Clínica Saúde &mdash; <time>Hoje, 14:32</time></div></li>
+              <li class="activity-item"><span class="activity-dot"></span><div><strong>Mensagem recebida:</strong> João Silva solicitou orçamento &mdash; <time>Hoje, 11:15</time></div></li>
+              <li class="activity-item"><span class="activity-dot"></span><div><strong>Projeto entregue:</strong> E-commerce Moda Express &mdash; <time>Ontem, 18:45</time></div></li>
+              <li class="activity-item"><span class="activity-dot"></span><div><strong>Novo cliente:</strong> Maria Oliveira cadastrada &mdash; <time>Ontem, 09:20</time></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Messages Panel -->
+        <div class="admin-panel hidden" id="panel-messages">
+          <div class="admin-table-card">
+            <h3>Mensagens recebidas</h3>
+            <table class="admin-table" role="grid">
+              <thead><tr><th>De</th><th>Assunto</th><th>Data</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>João Silva</td><td>Orçamento para site</td><td>24/06/2025</td><td><span class="badge-new">Novo</span></td></tr>
+                <tr><td>Maria Costa</td><td>Desenvolvimento de app</td><td>23/06/2025</td><td><span class="badge-read">Lido</span></td></tr>
+                <tr><td>Pedro Alves</td><td>Manutenção de sistema</td><td>22/06/2025</td><td><span class="badge-read">Lido</span></td></tr>
+                <tr><td>Ana Ferreira</td><td>Loja virtual urgente</td><td>21/06/2025</td><td><span class="badge-done">Respondido</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Clients Panel -->
+        <div class="admin-panel hidden" id="panel-clients">
+          <div class="admin-table-card">
+            <h3>Clientes cadastrados</h3>
+            <table class="admin-table" role="grid">
+              <thead><tr><th>Nome</th><th>Serviço</th><th>Status</th><th>Desde</th></tr></thead>
+              <tbody>
+                <tr><td>Advocacia Silva</td><td>Site Corporativo</td><td><span class="badge-done">Ativo</span></td><td>Jan/2025</td></tr>
+                <tr><td>Moda Express</td><td>E-commerce</td><td><span class="badge-done">Ativo</span></td><td>Mar/2025</td></tr>
+                <tr><td>Clínica Saúde</td><td>Landing Page</td><td><span class="badge-new">Em andamento</span></td><td>Jun/2025</td></tr>
+                <tr><td>Tech Startup</td><td>Sistema Web</td><td><span class="badge-read">Concluído</span></td><td>Fev/2025</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Projects Panel -->
+        <div class="admin-panel hidden" id="panel-projects">
+          <div class="admin-table-card">
+            <h3>Projetos em andamento</h3>
+            <table class="admin-table" role="grid">
+              <thead><tr><th>Projeto</th><th>Cliente</th><th>Prazo</th><th>Progresso</th></tr></thead>
+              <tbody>
+                <tr><td>Landing Page Clínica</td><td>Dr. Carlos Souza</td><td>30/06/2025</td><td><div class="progress-bar"><div class="progress-fill" style="width:75%"></div></div></td></tr>
+                <tr><td>ERP Gestão</td><td>Indústria ABC</td><td>15/07/2025</td><td><div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div></td></tr>
+                <tr><td>App Mobile</td><td>StartupXYZ</td><td>01/08/2025</td><td><div class="progress-bar"><div class="progress-fill" style="width:20%"></div></div></td></tr>
+                <tr><td>Jogo Web 2D</td><td>GameStudio BR</td><td>31/07/2025</td><td><div class="progress-bar"><div class="progress-fill" style="width:60%"></div></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Stats Panel -->
+        <div class="admin-panel hidden" id="panel-stats">
+          <div class="admin-cards-grid">
+            <div class="admin-stat-card wide">
+              <div class="asc-info">
+                <div class="asc-value" data-count="98">0</div><span style="color:#aaa">%</span>
+                <div class="asc-label">Taxa de satisfação dos clientes</div>
+              </div>
+            </div>
+            <div class="admin-stat-card wide">
+              <div class="asc-info">
+                <div class="asc-value" data-count="4.9">0</div><span style="color:#aaa">/5</span>
+                <div class="asc-label">Avaliação média no Google</div>
+              </div>
+            </div>
+          </div>
+          <div class="admin-chart-card" style="margin-top:1.5rem">
+            <h3>Performance mensal</h3>
+            <div class="admin-chart">
+              <div class="chart-bars">
+                <div class="chart-bar-wrap"><div class="chart-bar" style="--h:50%"></div><span>Jan</span></div>
+                <div class="chart-bar-wrap"><div class="chart-bar" style="--h:65%"></div><span>Fev</span></div>
+                <div class="chart-bar-wrap"><div class="chart-bar" style="--h:48%"></div><span>Mar</span></div>
+                <div class="chart-bar-wrap"><div class="chart-bar" style="--h:85%"></div><span>Abr</span></div>
+                <div class="chart-bar-wrap"><div class="chart-bar" style="--h:72%"></div><span>Mai</span></div>
+                <div class="chart-bar-wrap"><div class="chart-bar active" style="--h:100%"></div><span>Jun</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
